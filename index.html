@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shaik Shane Rabbani | Full Stack Developer</title>
+<meta name="description" content="Portfolio of A Shaik Shane Rabbani, MERN stack developer in Bengaluru.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#171a45;--panel:#222660;--ink:#eef0ff;--soft:#b9bde8;--amber:#ffb23e;--mint:#5ee6c4;--pink:#ff7aa8;--blue:#6fb7ff}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 "Instrument Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1}
+h1{font-size:clamp(2.6rem,7vw,5.2rem)}
+h2{font-size:clamp(1.8rem,4vw,2.8rem);margin-bottom:1.5rem}
+a{color:var(--mint)}
+.wrap{max-width:1100px;margin:auto;padding:0 22px}
+nav{display:flex;gap:20px;flex-wrap:wrap;justify-content:flex-end;padding-top:20px}
+nav a{color:var(--ink);text-decoration:none}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center;min-height:85vh}
+.hero p{color:var(--soft);margin:18px 0;max-width:34em}
+.btn,button{display:inline-block;font:600 1rem "Instrument Sans",sans-serif;padding:11px 20px;border-radius:40px;border:2px solid var(--amber);background:none;color:var(--ink);cursor:pointer;text-decoration:none;margin:0 8px 8px 0}
+.btn.fill,button[aria-pressed=true]{background:var(--amber);color:var(--bg)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+#scene{height:460px;touch-action:pan-y;cursor:grab}
+#info{min-height:3.5em;text-align:center;color:var(--soft)}
+#layers{text-align:center}
+section{padding:70px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.card{background:var(--panel);border-radius:18px;padding:26px;border-top:6px solid var(--c);transition:transform .15s,box-shadow .15s;transform-style:preserve-3d}
+.card:hover{box-shadow:0 22px 40px #0006}
+.card h3{font-size:1.45rem;margin-bottom:10px;transform:translateZ(30px)}
+#sky{position:fixed;inset:0;z-index:-1;pointer-events:none}
+.intro{height:92vh;display:flex;align-items:flex-end;justify-content:center;padding-bottom:30px}
+.demo{height:240px;touch-action:pan-y;cursor:grab}
+.card small{display:block;color:var(--soft);margin-top:14px}
+dl{display:grid;grid-template-columns:150px 1fr;gap:12px 20px}
+dt{color:var(--amber);font-weight:600}
+li{margin-bottom:6px}
+ul{padding-left:20px}
+footer{padding:60px 0;text-align:center}
+@media(max-width:780px){.hero{grid-template-columns:1fr}#scene{height:340px}dl{grid-template-columns:1fr;gap:4px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+<div class="intro" role="img" aria-label="Shane Rabbani written in moving 3D particles"><button id="tour" aria-pressed="false">Play tour</button></div>
+<header class="hero">
+<div>
+<h1>Shaik Shane Rabbani</h1>
+<p>Full stack (MERN) developer in Bengaluru. I build web apps with React, Node.js and MongoDB, with live data and AI features. Looking for a full stack or front-end developer role.</p>
+<a class="btn fill" href="#projects">See my projects</a>
+<a class="btn" href="https://mail.google.com/mail/?view=cm&fs=1&to=rabbani010506@gmail.com" target="_blank" rel="noopener">Email me</a>
+</div>
+<div>
+<div id="scene" role="img" aria-label="3D model of my tech stack"></div>
+<div id="layers"></div>
+<p id="info" aria-live="polite">Drag to rotate the stack. Pick a layer to see what I use.</p>
+</div>
+</header>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="grid">
+<article class="card" style="--c:var(--amber)"><div class="demo" data-kind="machine" role="img" aria-label="Animated 3D gears. Drag to rotate."></div><h3>AI Predictive Maintenance</h3><p>A 3D dashboard that monitors and predicts machine health using machine learning and IoT, with live sensor streaming.</p><small>MongoDB, Express, React, Node.js, Three.js, Recharts, SSE</small></article>
+<article class="card" style="--c:var(--blue)"><div class="demo" data-kind="mail" role="img" aria-label="Animated 3D envelope being scanned. Drag to rotate."></div><h3>PhishGuard</h3><p>Hackathon phishing email analyser built in a team of four. I wrote the email parser, header and attachment analysis, and SPF, DKIM and DMARC checks.</p><small>Python, React, BeautifulSoup, scikit-learn, RAG, LLM APIs</small></article>
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<dl>
+<dt>Languages</dt><dd>Java, JavaScript, Python, C, C++</dd>
+<dt>Web</dt><dd>HTML5, CSS3, React.js, Node.js, Express.js, REST APIs, JWT, Socket.io, Three.js, Recharts, Axios</dd>
+<dt>AI and ML</dt><dd>scikit-learn, RAG, LLM APIs, BeautifulSoup</dd>
+<dt>Databases</dt><dd>MongoDB, Mongoose, SQL</dd>
+<dt>Tools</dt><dd>VS Code, Postman, Git, GitHub</dd>
+</dl>
+</section>
+
+<section id="experience">
+<h2>Experience and education</h2>
+<h3>Frontend Developer Intern, Fidrox Technologies</h3>
+<p>July to August 2026. Built responsive React components for desktop and mobile, and debugged UI issues.</p><br>
+<h3>B.Tech in Computer Science, Alliance University</h3>
+<p>2023 to 2027.</p><br>
+</section>
+
+<footer id="contact">
+<h2>Let’s work together</h2>
+<p>rabbani010506@gmail.com</p>
+<a class="btn fill" href="https://mail.google.com/mail/?view=cm&fs=1&to=rabbani010506@gmail.com" target="_blank" rel="noopener">Email me</a>
+<a class="btn" href="https://www.linkedin.com/in/shaik-shane-rabbani-a31b3a409/" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn" href="https://github.com/RABBANI2006-wq?tab=repositories" target="_blank" rel="noopener">GitHub</a>
+<a class="btn" href="https://leetcode.com/u/MahiRabbi123/" target="_blank" rel="noopener">LeetCode</a>
+</footer>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const data=[['Interface','React, Three.js, Recharts, HTML5, CSS3',0xffb23e],['Server','Node.js, Express, REST APIs, JWT, Socket.io',0x5ee6c4],['Database','MongoDB, Mongoose, SQL',0xff7aa8],['AI','scikit-learn, RAG, Gemini/OpenAI APIs',0x6fb7ff]];
+let picked=-1;
+const buttons=data.map((d,i)=>{const b=document.createElement('button');b.textContent=d[0];b.setAttribute('aria-pressed','false');b.onclick=()=>pick(i);document.getElementById('layers').appendChild(b);return b});
+function pick(i){picked=i;buttons.forEach((b,j)=>b.setAttribute('aria-pressed',i===j));document.getElementById('info').textContent=data[i][1]}
+
+document.querySelectorAll('.card').forEach(c=>{
+ c.onpointermove=e=>{if(still||e.pointerType!=='mouse')return;const r=c.getBoundingClientRect();
+  c.style.transform=`perspective(800px) rotateY(${((e.clientX-r.left)/r.width-.5)*12}deg) rotateX(${(.5-(e.clientY-r.top)/r.height)*12}deg)`};
+ c.onpointerleave=()=>c.style.transform='';
+});
+
+try{
+const box=document.getElementById('scene');
+const renderer=new THREE.WebGLRenderer({antialias:true,alpha:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+box.appendChild(renderer.domElement);
+const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(40,1,.1,100);
+cam.position.set(0,4,11);cam.lookAt(0,0,0);
+scene.add(new THREE.AmbientLight(0xffffff,.65));
+const sun=new THREE.DirectionalLight(0xffffff,.6);sun.position.set(3,6,5);scene.add(sun);
+const stack=new THREE.Group();scene.add(stack);
+const slabs=data.map((d,i)=>{
+ const g=new THREE.BoxGeometry(3.6,.45,3.6);
+ const m=new THREE.Mesh(g,new THREE.MeshLambertMaterial({color:d[2],transparent:true}));
+ m.add(new THREE.LineSegments(new THREE.EdgesGeometry(g),new THREE.LineBasicMaterial({color:0xffffff})));
+ m.position.y=1.8-i*1.2;stack.add(m);return m});
+const pts=[];for(let i=0;i<600;i++)pts.push((Math.random()-.5)*16);
+const pg=new THREE.BufferGeometry();pg.setAttribute('position',new THREE.Float32BufferAttribute(pts,3));
+const dots=new THREE.Points(pg,new THREE.PointsMaterial({color:0xb9bde8,size:.05}));scene.add(dots);
+function size(){const w=box.clientWidth,h=box.clientHeight;renderer.setSize(w,h);cam.aspect=w/h;cam.position.z=w<420?13:11;cam.updateProjectionMatrix()}
+addEventListener('resize',size);size();
+let down=false,x=0,moved=0,spin=.7;
+const ray=new THREE.Raycaster(),mouse=new THREE.Vector2(),el=renderer.domElement;
+el.onpointerdown=e=>{down=true;x=e.clientX;moved=0;el.setPointerCapture(e.pointerId)};
+el.onpointermove=e=>{if(!down)return;const dx=e.clientX-x;spin+=dx*.01;moved+=Math.abs(dx);x=e.clientX};
+el.onpointercancel=()=>down=false;
+el.onpointerup=e=>{down=false;if(moved>6)return;const r=el.getBoundingClientRect();
+ mouse.set((e.clientX-r.left)/r.width*2-1,1-(e.clientY-r.top)/r.height*2);ray.setFromCamera(mouse,cam);
+ const hit=ray.intersectObjects(slabs)[0];if(hit)pick(slabs.indexOf(hit.object))};
+(function loop(){
+ if(!down&&!still){spin+=.003;dots.rotation.y+=.0006}
+ stack.rotation.y=spin;
+ slabs.forEach((s,i)=>{const t=i===picked?1.18:1;s.scale.x+=(t-s.scale.x)*.12;s.scale.z=s.scale.x;s.material.opacity=picked<0||i===picked?1:.4});
+ renderer.render(scene,cam);requestAnimationFrame(loop)})();
+}catch(e){document.getElementById('info').textContent='Pick a layer to see what I use.';document.getElementById('scene').style.display='none'}
+
+document.querySelectorAll('.demo').forEach(box=>{
+ try{
+ const r=new THREE.WebGLRenderer({antialias:true,alpha:true});r.setPixelRatio(Math.min(devicePixelRatio,2));box.appendChild(r.domElement);
+ const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(40,1,.1,50);cam.position.z=7;
+ sc.add(new THREE.AmbientLight(0xffffff,.6));const l=new THREE.DirectionalLight(0xffffff,.7);l.position.set(2,3,4);sc.add(l);
+ const g=new THREE.Group();sc.add(g);
+ r.shadowMap.enabled=true;r.shadowMap.type=THREE.PCFSoftShadowMap;
+ l.position.set(-3,4,5);l.intensity=.75;l.castShadow=true;l.shadow.mapSize.set(1024,1024);l.shadow.radius=4;
+ const rim=new THREE.PointLight(0x6fb7ff,.8,20);rim.position.set(4,-1,3);sc.add(rim);
+ const std=(c,me,ro)=>new THREE.MeshStandardMaterial({color:c,metalness:me,roughness:ro,side:THREE.DoubleSide});
+ const add=(geo,m,x=0,y=0,z=0,p=g)=>{const o=new THREE.Mesh(geo,m);o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;p.add(o);return o};
+ const solid=(pts,d,hole)=>{const sh=new THREE.Shape(pts.map(v=>new THREE.Vector2(v[0],v[1])));
+  if(hole){const h=new THREE.Path();h.absarc(0,0,hole,0,Math.PI*2,true);sh.holes.push(h)}
+  return new THREE.ExtrudeGeometry(sh,{depth:d,bevelEnabled:true,bevelSize:.025,bevelThickness:.025,bevelSegments:3,curveSegments:32})};
+ let tick;
+ if(box.dataset.kind==='machine'){
+  const gear=(rad,n,m,x,y)=>{const pts=[];for(let i=0;i<n;i++)[[0,0],[.2,.24],[.45,.24],[.65,0]].forEach(v=>{const q=(i+v[0])/n*Math.PI*2;pts.push([Math.cos(q)*(rad+v[1]),Math.sin(q)*(rad+v[1])])});
+   const w=add(solid(pts,.4,rad*.55),m,x,y,-.2);
+   for(let i=0;i<3;i++)add(new THREE.BoxGeometry(rad*1.2,.14,.18),m,0,0,.2,w).rotation.z=i*Math.PI/3;
+   add(new THREE.CylinderGeometry(.22,.22,.6,32),std(0x8d93a8,.6,.3),0,0,.2,w).rotation.x=Math.PI/2;return w};
+  const big=gear(1.2,16,std(0xc9a45c,.65,.32),-.75,-.1),small=gear(.75,10,std(0xaab4c8,.65,.28),1.5,.45);
+  tick=t=>{big.rotation.z=t*.5;small.rotation.z=-t*.8+.15}
+ }else{
+  const paper=std(0xf1eadc,0,.85),flap=std(0xe6dcc8,0,.85);
+  add(new THREE.BoxGeometry(3.6,2.3,.06),flap,0,-.3,-.12);
+  const cv=document.createElement('canvas');cv.width=512;cv.height=320;const c=cv.getContext('2d');
+  c.fillStyle='#fff';c.fillRect(0,0,512,320);c.fillStyle='#222';c.font='bold 30px sans-serif';
+  c.fillText('Subject: Verify your account',30,55);c.font='24px sans-serif';c.fillText('From: support@examp1e.com',30,95);
+  c.fillStyle='#bbb';for(let i=0;i<4;i++)c.fillRect(30,125+i*30,430-i*40,9);
+  add(new THREE.PlaneGeometry(3.2,2),new THREE.MeshStandardMaterial({map:new THREE.CanvasTexture(cv),roughness:.9}),0,.35,-.05);
+  add(solid([[-1.8,-1.45],[-1.8,.85],[0,-.45]],.03),paper);add(solid([[1.8,-1.45],[0,-.45],[1.8,.85]],.03),paper);
+  add(solid([[-1.8,-1.45],[1.8,-1.45],[0,-.15]],.03),std(0xf7f1e5,0,.8),0,0,.05);
+  const glow=new THREE.MeshBasicMaterial({color:0xff4d7d});
+  const beam=add(new THREE.CylinderGeometry(.018,.018,4,12),glow,0,0,.3);beam.rotation.z=Math.PI/2;beam.castShadow=false;
+  const light=new THREE.PointLight(0xff4d7d,1.2,2.5);g.add(light);
+  tick=t=>{beam.position.y=Math.sin(t*1.3)*1.25;light.position.set(0,beam.position.y,.5)}
+ }
+ const size=()=>{r.setSize(box.clientWidth,box.clientHeight);cam.aspect=box.clientWidth/box.clientHeight;cam.updateProjectionMatrix()};
+ addEventListener('resize',size);size();
+ let down=false,x=0,turn=0;
+ box.onpointerdown=e=>{down=true;x=e.clientX;box.setPointerCapture(e.pointerId)};
+ box.onpointermove=e=>{if(down){turn+=(e.clientX-x)*.01;x=e.clientX}};
+ box.onpointerup=box.onpointercancel=()=>down=false;
+ (function run(ms=0){const t=still?0:ms/1000;tick(t);g.rotation.y=turn+Math.sin(t*.5)*.45;r.render(sc,cam);requestAnimationFrame(run)})();
+ }catch(e){box.style.display='none'}
+});
+
+const tour=document.getElementById('tour');let playing=false,pos=0;
+function stop(){playing=false;document.documentElement.style.scrollBehavior='';tour.textContent='Play tour';tour.setAttribute('aria-pressed','false')}
+function step(){if(!playing)return;pos+=1.6;scrollTo(0,pos);if(pos>=document.body.scrollHeight-innerHeight)return stop();requestAnimationFrame(step)}
+tour.onclick=()=>{if(playing)return stop();playing=true;pos=scrollY;document.documentElement.style.scrollBehavior='auto';tour.textContent='Stop tour';tour.setAttribute('aria-pressed','true');step()};
+['wheel','touchstart','keydown'].forEach(n=>addEventListener(n,e=>{if(e.target!==tour)stop()},{passive:true}));
+
+try{
+ const r=new THREE.WebGLRenderer({antialias:true,alpha:true});r.setPixelRatio(Math.min(devicePixelRatio,2));r.domElement.id='sky';document.body.appendChild(r.domElement);
+ const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(60,1,.1,200);
+ const c=document.createElement('canvas');c.width=600;c.height=300;const x=c.getContext('2d');
+ x.font='bold 130px sans-serif';x.textAlign='center';x.fillText('SHANE',300,130);x.fillText('RABBANI',300,265);
+ const px=x.getImageData(0,0,600,300).data,home=[],far=[],col=[],tint=[0xffb23e,0x5ee6c4,0xff7aa8,0x6fb7ff].map(h=>new THREE.Color(h));
+ for(let j=0;j<300;j+=4)for(let i=0;i<600;i+=4)if(px[(j*600+i)*4+3]>128){
+  home.push((i-300)/40,(150-j)/40,0);far.push((Math.random()-.5)*50,(Math.random()-.5)*35,(Math.random()-.5)*70);
+  const k=tint[Math.floor(i/151)];col.push(k.r,k.g,k.b)}
+ const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(far.slice(),3));geo.setAttribute('color',new THREE.Float32BufferAttribute(col,3));
+ const cloud=new THREE.Points(geo,new THREE.PointsMaterial({size:.11,vertexColors:true,transparent:true}));cloud.frustumCulled=false;sc.add(cloud);
+
+ sc.add(new THREE.AmbientLight(0xffffff,.55));const key=new THREE.DirectionalLight(0xffffff,.9);key.position.set(4,6,8);sc.add(key);
+ const lap=new THREE.Group();sc.add(lap);
+ const metal=new THREE.MeshStandardMaterial({color:0xb8bccb,metalness:.7,roughness:.3});
+ const part=(w,h,d,m,p)=>{const o=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),m);p.add(o);return o};
+ part(5,.18,3.2,metal,lap);
+ const dark=new THREE.MeshStandardMaterial({color:0x22242e,roughness:.6});
+ for(let row=0;row<4;row++)for(let k=0;k<12;k++)part(.3,.05,.28,dark,lap).position.set(-2.04+k*.37,.11,-1.1+row*.38);
+ part(1.5,.02,.8,dark,lap).position.set(0,.1,.95);
+ const lid=new THREE.Group();lid.position.z=-1.6;lap.add(lid);part(5,3.2,.12,metal,lid).position.y=1.6;
+ const sv=document.createElement('canvas');sv.width=512;sv.height=320;const q=sv.getContext('2d');
+ const tex=new THREE.CanvasTexture(sv);
+ const screen=new THREE.Mesh(new THREE.PlaneGeometry(4.75,2.95),new THREE.MeshBasicMaterial({map:tex}));screen.position.set(0,1.6,.07);lid.add(screen);
+ const code=['const app = express();','app.use(express.json());',"mongoose.connect(MONGO_URI);","app.get('/api/health', check);",'io.on("connection", stream);','app.listen(5000);'];
+ let shown=-1;
+ function type(n){if(n===shown)return;shown=n;q.fillStyle='#10132e';q.fillRect(0,0,512,320);q.font='24px monospace';q.fillStyle='#5ee6c4';
+  let left=n;code.forEach((line,i)=>{if(left>0)q.fillText(line.slice(0,left),20,50+i*44);left-=line.length});tex.needsUpdate=true}
+ const size=()=>{r.setSize(innerWidth,innerHeight);cam.aspect=innerWidth/innerHeight;cam.position.z=Math.max(14,8/(.577*cam.aspect));cam.updateProjectionMatrix()};
+ addEventListener('resize',size);size();
+ let t0;
+ (function run(ms=0){
+  t0??=ms;const t=(ms-t0)/1000,build=still?1:Math.min(t/3,1),gone=still?0:Math.min(scrollY/innerHeight,1);
+  const m=(1-Math.pow(1-build,3))*(1-gone),p=geo.attributes.position.array;
+  for(let i=0;i<p.length;i++)p[i]=far[i]+(home[i]-far[i])*m;
+  geo.attributes.position.needsUpdate=true;
+  cloud.material.opacity=1-gone*.55;
+  cloud.rotation.y=still?0:Math.sin(t*.5)*.25*(1-gone)+Math.max(scrollY/innerHeight-1,0)*.35+gone*t*.02;
+  lap.position.set(0,-5.6-gone*18,1);lap.rotation.set(.22,still?-.35:Math.sin(t*.7)*.55,0);lap.visible=gone<1;
+  type(still?999:Math.floor(t*22)%220);
+  r.render(sc,cam);requestAnimationFrame(run)})();
+}catch(e){document.querySelector('.intro').style.display='none'}
+</script>
+</body>
+</html>
