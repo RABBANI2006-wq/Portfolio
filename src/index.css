@@ -1,0 +1,35 @@
+:root{--bg:#171a45;--panel:#222660;--ink:#eef0ff;--soft:#b9bde8;--amber:#ffb23e;--mint:#5ee6c4;--pink:#ff7aa8;--blue:#6fb7ff}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 "Instrument Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1}
+h1{font-size:clamp(2.6rem,7vw,5.2rem)}
+h2{font-size:clamp(1.8rem,4vw,2.8rem);margin-bottom:1.5rem}
+a{color:var(--mint)}
+.wrap{max-width:1100px;margin:auto;padding:0 22px}
+nav{display:flex;gap:20px;flex-wrap:wrap;justify-content:flex-end;padding-top:20px}
+nav a{color:var(--ink);text-decoration:none}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center;min-height:85vh}
+.hero p{color:var(--soft);margin:18px 0;max-width:34em}
+.btn,button{display:inline-block;font:600 1rem "Instrument Sans",sans-serif;padding:11px 20px;border-radius:40px;border:2px solid var(--amber);background:none;color:var(--ink);cursor:pointer;text-decoration:none;margin:0 8px 8px 0}
+.btn.fill,button[aria-pressed=true]{background:var(--amber);color:var(--bg)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+#scene{height:460px;touch-action:pan-y;cursor:grab}
+#info{min-height:3.5em;text-align:center;color:var(--soft)}
+#layers{text-align:center}
+section{padding:70px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.card{background:var(--panel);border-radius:18px;padding:26px;border-top:6px solid var(--c);transition:transform .15s,box-shadow .15s;transform-style:preserve-3d}
+.card:hover{box-shadow:0 22px 40px #0006}
+.card h3{font-size:1.45rem;margin-bottom:10px;transform:translateZ(30px)}
+#sky{position:fixed;inset:0;z-index:-1;pointer-events:none}
+.intro{height:92vh;display:flex;align-items:flex-end;justify-content:center;padding-bottom:30px}
+.demo{height:240px;touch-action:pan-y;cursor:grab}
+.card small{display:block;color:var(--soft);margin-top:14px}
+dl{display:grid;grid-template-columns:150px 1fr;gap:12px 20px}
+dt{color:var(--amber);font-weight:600}
+li{margin-bottom:6px}
+ul{padding-left:20px}
+footer{padding:60px 0;text-align:center}
+@media(max-width:780px){.hero{grid-template-columns:1fr}#scene{height:340px}dl{grid-template-columns:1fr;gap:4px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
